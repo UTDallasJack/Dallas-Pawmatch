@@ -1,0 +1,385 @@
+[
+  {
+    "id": "V001",
+    "name": "Sarah Chen",
+    "email": "sarah.chen@example.com",
+    "role_interest": [
+      "foster"
+    ],
+    "experience_level": "experienced",
+    "housing": "house",
+    "has_yard": true,
+    "yard_fenced": true,
+    "fence_height_ft": 6,
+    "household_adults": 2,
+    "household_children_ages": [],
+    "other_pets": [],
+    "hours_home_per_day": 10,
+    "preferred_size": [
+      "medium",
+      "large"
+    ],
+    "preferred_energy": [
+      "medium",
+      "high"
+    ],
+    "willing_medical_foster": false,
+    "willing_behavioral_foster": true,
+    "ok_with_training": true,
+    "allergies": false,
+    "vehicle": true,
+    "schedule_notes": "Works from home Mon-Fri, weekends free.",
+    "city": "Richardson",
+    "open_to_longest_stay": true
+  },
+  {
+    "id": "V002",
+    "name": "Marcus Reyes",
+    "email": "m.reyes@example.com",
+    "role_interest": [
+      "volunteer-walker",
+      "transport"
+    ],
+    "experience_level": "beginner",
+    "housing": "apartment",
+    "has_yard": false,
+    "yard_fenced": false,
+    "fence_height_ft": 0,
+    "household_adults": 1,
+    "household_children_ages": [],
+    "other_pets": [
+      "cat"
+    ],
+    "hours_home_per_day": 4,
+    "preferred_size": [
+      "small",
+      "medium"
+    ],
+    "preferred_energy": [
+      "low",
+      "medium"
+    ],
+    "willing_medical_foster": false,
+    "willing_behavioral_foster": false,
+    "ok_with_training": false,
+    "allergies": false,
+    "vehicle": true,
+    "schedule_notes": "Available evenings + weekends. Has reliable car for transport runs.",
+    "city": "Plano",
+    "open_to_longest_stay": false
+  },
+  {
+    "id": "V003",
+    "name": "Linda Park",
+    "email": "linda.park@example.com",
+    "role_interest": [
+      "foster",
+      "hospice-foster"
+    ],
+    "experience_level": "very-experienced",
+    "housing": "house",
+    "has_yard": true,
+    "yard_fenced": true,
+    "fence_height_ft": 5,
+    "household_adults": 1,
+    "household_children_ages": [],
+    "other_pets": [],
+    "hours_home_per_day": 14,
+    "preferred_size": [
+      "small",
+      "medium"
+    ],
+    "preferred_energy": [
+      "low"
+    ],
+    "willing_medical_foster": true,
+    "willing_behavioral_foster": false,
+    "ok_with_training": true,
+    "allergies": false,
+    "vehicle": true,
+    "schedule_notes": "Retired RN. Has fostered 14 seniors. Comfortable with meds, end-of-life care.",
+    "city": "Plano",
+    "open_to_longest_stay": true
+  },
+  {
+    "id": "V004",
+    "name": "The Patel Family",
+    "email": "patels@example.com",
+    "role_interest": [
+      "foster"
+    ],
+    "experience_level": "intermediate",
+    "housing": "house",
+    "has_yard": true,
+    "yard_fenced": true,
+    "fence_height_ft": 6,
+    "household_adults": 2,
+    "household_children_ages": [
+      8,
+      11
+    ],
+    "other_pets": [
+      "dog"
+    ],
+    "hours_home_per_day": 8,
+    "preferred_size": [
+      "medium",
+      "large"
+    ],
+    "preferred_energy": [
+      "medium",
+      "high"
+    ],
+    "willing_medical_foster": false,
+    "willing_behavioral_foster": false,
+    "ok_with_training": true,
+    "allergies": false,
+    "vehicle": true,
+    "schedule_notes": "Two kids who LOVE dogs. Family dog is a friendly 5yr old golden.",
+    "city": "Carrollton",
+    "open_to_longest_stay": true
+  },
+  {
+    "id": "V005",
+    "name": "Jamal Washington",
+    "email": "jamal.w@example.com",
+    "role_interest": [
+      "volunteer-walker",
+      "foster"
+    ],
+    "experience_level": "experienced",
+    "housing": "house",
+    "has_yard": true,
+    "yard_fenced": true,
+    "fence_height_ft": 8,
+    "household_adults": 1,
+    "household_children_ages": [],
+    "other_pets": [],
+    "hours_home_per_day": 12,
+    "preferred_size": [
+      "large"
+    ],
+    "preferred_energy": [
+      "high",
+      "very-high"
+    ],
+    "willing_medical_foster": false,
+    "willing_behavioral_foster": true,
+    "ok_with_training": true,
+    "allergies": false,
+    "vehicle": true,
+    "schedule_notes": "Marathon runner. Trail-runs daily. Looking for a running buddy. No kids/pets.",
+    "city": "Plano",
+    "open_to_longest_stay": true
+  },
+  {
+    "id": "V006",
+    "name": "Emma O'Brien",
+    "email": "emma.ob@example.com",
+    "role_interest": [
+      "foster"
+    ],
+    "experience_level": "beginner",
+    "housing": "apartment",
+    "has_yard": false,
+    "yard_fenced": false,
+    "fence_height_ft": 0,
+    "household_adults": 1,
+    "household_children_ages": [],
+    "other_pets": [],
+    "hours_home_per_day": 16,
+    "preferred_size": [
+      "small"
+    ],
+    "preferred_energy": [
+      "low",
+      "medium"
+    ],
+    "willing_medical_foster": false,
+    "willing_behavioral_foster": false,
+    "ok_with_training": false,
+    "allergies": true,
+    "allergy_details": "Sensitive to most dog dander; needs hypoallergenic breed",
+    "vehicle": false,
+    "schedule_notes": "Works from home full-time. Quiet apartment. First-time fosterer.",
+    "city": "Richardson",
+    "open_to_longest_stay": false
+  },
+  {
+    "id": "V007",
+    "name": "Robert Kim",
+    "email": "rob.kim@example.com",
+    "role_interest": [
+      "volunteer-walker",
+      "transport"
+    ],
+    "experience_level": "intermediate",
+    "housing": "apartment",
+    "has_yard": false,
+    "yard_fenced": false,
+    "fence_height_ft": 0,
+    "household_adults": 2,
+    "household_children_ages": [
+      3
+    ],
+    "other_pets": [],
+    "hours_home_per_day": 6,
+    "preferred_size": [
+      "small",
+      "medium"
+    ],
+    "preferred_energy": [
+      "medium"
+    ],
+    "willing_medical_foster": false,
+    "willing_behavioral_foster": false,
+    "ok_with_training": true,
+    "allergies": false,
+    "vehicle": true,
+    "schedule_notes": "Has toddler. Free Sat mornings for walks/transport. No fosters yet.",
+    "city": "Carrollton",
+    "open_to_longest_stay": false
+  },
+  {
+    "id": "V008",
+    "name": "Greta M\u00fcller",
+    "email": "greta.m@example.com",
+    "role_interest": [
+      "foster",
+      "behavioral-foster"
+    ],
+    "experience_level": "very-experienced",
+    "housing": "house",
+    "has_yard": true,
+    "yard_fenced": true,
+    "fence_height_ft": 6,
+    "household_adults": 1,
+    "household_children_ages": [],
+    "other_pets": [],
+    "hours_home_per_day": 10,
+    "preferred_size": [
+      "medium",
+      "large"
+    ],
+    "preferred_energy": [
+      "medium",
+      "high"
+    ],
+    "willing_medical_foster": false,
+    "willing_behavioral_foster": true,
+    "ok_with_training": true,
+    "allergies": false,
+    "vehicle": true,
+    "schedule_notes": "Certified dog trainer. Specializes in fear-based reactivity & trauma cases. Adult-only home.",
+    "city": "Richardson",
+    "open_to_longest_stay": true
+  },
+  {
+    "id": "V009",
+    "name": "The Johnson Family",
+    "email": "johnsons@example.com",
+    "role_interest": [
+      "foster"
+    ],
+    "experience_level": "beginner",
+    "housing": "house",
+    "has_yard": true,
+    "yard_fenced": true,
+    "fence_height_ft": 4,
+    "household_adults": 2,
+    "household_children_ages": [
+      6,
+      9,
+      13
+    ],
+    "other_pets": [],
+    "hours_home_per_day": 7,
+    "preferred_size": [
+      "small",
+      "medium"
+    ],
+    "preferred_energy": [
+      "medium"
+    ],
+    "willing_medical_foster": false,
+    "willing_behavioral_foster": false,
+    "ok_with_training": true,
+    "allergies": false,
+    "vehicle": true,
+    "schedule_notes": "Three kids excited to foster. Want a friendly family-oriented dog.",
+    "city": "Carrollton",
+    "open_to_longest_stay": false
+  },
+  {
+    "id": "V010",
+    "name": "Diane Whitfield",
+    "email": "d.whit@example.com",
+    "role_interest": [
+      "foster"
+    ],
+    "experience_level": "experienced",
+    "housing": "house",
+    "has_yard": true,
+    "yard_fenced": true,
+    "fence_height_ft": 5,
+    "household_adults": 1,
+    "household_children_ages": [],
+    "other_pets": [
+      "cat",
+      "cat"
+    ],
+    "hours_home_per_day": 9,
+    "preferred_size": [
+      "small",
+      "medium"
+    ],
+    "preferred_energy": [
+      "low",
+      "medium"
+    ],
+    "willing_medical_foster": true,
+    "willing_behavioral_foster": false,
+    "ok_with_training": true,
+    "allergies": false,
+    "vehicle": true,
+    "schedule_notes": "Quiet home with two senior cats. Has fostered cat-friendly dogs before.",
+    "city": "Plano",
+    "open_to_longest_stay": true
+  },
+  {
+    "id": "V011",
+    "name": "Rosa Hernandez",
+    "email": "rosa.h@example.com",
+    "role_interest": [
+      "foster",
+      "volunteer-walker"
+    ],
+    "experience_level": "very-experienced",
+    "housing": "house",
+    "has_yard": true,
+    "yard_fenced": true,
+    "fence_height_ft": 6,
+    "household_adults": 1,
+    "household_children_ages": [],
+    "other_pets": [
+      "dog"
+    ],
+    "hours_home_per_day": 9,
+    "preferred_size": [
+      "medium",
+      "large"
+    ],
+    "preferred_energy": [
+      "medium",
+      "high"
+    ],
+    "willing_medical_foster": false,
+    "willing_behavioral_foster": false,
+    "ok_with_training": true,
+    "allergies": false,
+    "vehicle": true,
+    "schedule_notes": "Runs a small dog-walking business out of her home. Brings fosters on routes for safe socialization. Resident dog is a 9yr old gentle Lab mix who loves company.",
+    "city": "Richardson",
+    "open_to_longest_stay": true
+  }
+]
